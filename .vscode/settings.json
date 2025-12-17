@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "~/or_py_env/bin/python",
+    "python-envs.pythonProjects": []
+    // "python.defaultInterpreterPath": "~\pvtatoms_py_env\Scripts\python.exe"
+    //  "python.defaultInterpreterPath": "C:\\Users\\ADM\\pvtatoms_py_env\\Scripts\\python.exe"
+    //  "python.defaultInterpreterPath": "~\\pvtatoms_py_env\\Scripts\\python.exe"
+    
+}
